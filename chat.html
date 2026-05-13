@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Buildora | Chat</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:#0b1220;
+color:white;
+}
+
+/* NAVBAR */
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+background:#0f172a;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+background:#22c55e;
+padding:8px 12px;
+border-radius:10px;
+font-weight:bold;
+}
+
+.links a{
+color:white;
+margin:0 8px;
+text-decoration:none;
+font-size:14px;
+}
+
+.links a:hover{color:#22c55e;}
+
+/* CHAT */
+.main{
+padding:30px 8%;
+}
+
+.chat-box{
+max-width:600px;
+margin:auto;
+background:#111827;
+padding:20px;
+border-radius:12px;
+height:70vh;
+display:flex;
+flex-direction:column;
+justify-content:space-between;
+}
+
+.messages{
+overflow-y:auto;
+padding:10px;
+height:100%;
+}
+
+.msg{
+background:#1f2937;
+padding:10px;
+margin:10px 0;
+border-radius:10px;
+width:fit-content;
+}
+
+.msg.user{
+background:#22c55e;
+margin-left:auto;
+color:white;
+}
+
+.input-box{
+display:flex;
+gap:10px;
+}
+
+input{
+flex:1;
+padding:10px;
+border:none;
+border-radius:8px;
+outline:none;
+}
+
+button{
+padding:10px 15px;
+background:#22c55e;
+border:none;
+color:white;
+border-radius:8px;
+cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+<div class="logo">B | Buildora</div>
+
+<div class="links">
+<a href="index.html">Home</a>
+<a href="login.html">Login</a>
+<a href="profile.html">Profile</a>
+<a href="services.html">Services</a>
+<a href="request.html">Request</a>
+<a href="follow-up.html">Follow-up</a>
+<a href="chat.html">Chat</a>
+<a href="booking.html">Booking</a>
+<a href="payment.html">Payment</a>
+<a href="portfolio.html">Portfolio</a>
+<a href="notifications.html">Notifications</a>
+<a href="reviews.html">Reviews</a>
+<a href="contact.html">Contact</a>
+</div>
+</nav>
+
+<!-- CHAT -->
+<div class="main">
+
+<div class="chat-box">
+
+<div class="messages">
+<div class="msg">Hello 👋 How can I help you?</div>
+<div class="msg user">I want a design for my villa</div>
+<div class="msg">Great! We can start immediately.</div>
+</div>
+
+<div class="input-box">
+<input placeholder="Type message...">
+<button>Send</button>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Buildora | Request</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:#0b1220;
+color:white;
+}
+
+/* NAVBAR */
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+background:#0f172a;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+background:#22c55e;
+padding:8px 12px;
+border-radius:10px;
+font-weight:bold;
+}
+
+.links a{
+color:white;
+margin:0 8px;
+text-decoration:none;
+font-size:14px;
+}
+
+.links a:hover{
+color:#22c55e;
+}
+
+/* MAIN */
+.main{
+padding:50px 8%;
+}
+
+/* FORM CARD */
+.card{
+background:#111827;
+padding:25px;
+border-radius:12px;
+max-width:500px;
+margin:auto;
+}
+
+input, textarea{
+width:100%;
+padding:10px;
+margin:10px 0;
+border:none;
+border-radius:5px;
+outline:none;
+}
+
+button{
+padding:10px;
+width:100%;
+background:#22c55e;
+border:none;
+color:white;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#16a34a;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🔗 NAVBAR (مربوط بكل الصفحات) -->
+<nav class="navbar">
+
+<div class="logo">B | Buildora</div>
+
+<div class="links">
+<a href="index.html">Home</a>
+<a href="login.html">Login</a>
+<a href="profile.html">Profile</a>
+<a href="services.html">Services</a>
+<a href="request.html">Request</a>
+<a href="follow-up.html">Follow-up</a>
+<a href="chat.html">Chat</a>
+<a href="booking.html">Booking</a>
+<a href="payment.html">Payment</a>
+<a href="portfolio.html">Portfolio</a>
+<a href="notifications.html">Notifications</a>
+<a href="reviews.html">Reviews</a>
+<a href="contact.html">Contact</a>
+</div>
+
+</nav>
+
+<!-- 📝 CONTENT -->
+<div class="main">
+
+<h1>Request Service</h1>
+
+<div class="card">
+
+<input type="text" placeholder="Full Name">
+<input type="text" placeholder="Project Type">
+<textarea rows="5" placeholder="Project Details"></textarea>
+
+<button>Send Request</button>
+
+</div>
+
+</div>
+
+</body>
+</html>
